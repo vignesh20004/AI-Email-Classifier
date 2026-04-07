@@ -58,6 +58,7 @@ email-classifier-app/
 │
 ├── train_model.py
 └── README.md
+---
 
 ## ⚙️ Setup Instructions
 
@@ -81,7 +82,6 @@ npm install
 npm run dev
 
 Frontend runs on:
-
 http://localhost:5173
 
 ### 🔐 Gmail API Setup
